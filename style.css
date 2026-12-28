@@ -47,3 +47,5 @@ nav{padding:1rem 0}
 footer{gap:.5rem}
 }
 @media(prefers-reduced-motion:no-preference){a,summary{transition:color .18s,background-color .18s}details[open] p{animation:appear .2s ease-out}@keyframes appear{from{opacity:0;transform:translateY(-.3rem)}}}
+html:lang(ru) .paper h1{font-size:clamp(1.42rem,7.65vw,3rem);line-height:1.13}
+@media(max-width:370px){html:lang(ru) .hero h1{font-size:8.6vw}}
