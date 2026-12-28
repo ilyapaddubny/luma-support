@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#120f1e">
+<title>Privacy policy · Luma</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+const requested=new URLSearchParams(location.search).get("lang");
+const locale=["en","ru"].includes(requested)?requested:(navigator.language.toLowerCase().startsWith("ru")?"ru":"en");
+document.documentElement.lang=locale;
+if(locale==="ru")document.title="Конфиденциальность Luma · Luma";
+</script>
+</head>
+<body class="paper">
+<nav>
+<a class="home" data-page href="index.html"><img src="icon.png" alt="" width="44" height="44">Luma</a>
+<div class="choose"><a href="?lang=en" aria-label="English" hreflang="en">EN</a><a href="?lang=ru" aria-label="Русский" hreflang="ru">RU</a></div>
+</nav>
+<main>
+<h1><span lang="en">Luma privacy policy</span><span lang="ru">Политика конфиденциальности Luma</span></h1>
+<p class="date"><span lang="en">Updated December 28, 2026</span><span lang="ru">Обновлено 28 декабря 2026 года</span></p>
+<p><span lang="en">I’m Ilya Paddubny, the developer of Luma for iPhone. Luma works without a Luma account. I do not collect your calculations or formulas. The app has no advertising SDKs, tracking or analytics.</span><span lang="ru">Меня зовут Ilya Paddubny, я разработчик Luma для iPhone. Калькулятор работает без регистрации. Я не собираю ваши расчёты или формулы. В приложении нет рекламных модулей, отслеживания или аналитики.</span></p>
+<h2><span lang="en">On your iPhone</span><span lang="ru">На вашем iPhone</span></h2><p><span lang="en">Luma stores your current calculation, up to 100 recent unpinned calculations, pinned entries, custom formulas and preferences on your iPhone. To limit support reminders, it saves a first-use date, a count of up to five calculations and the last reminder date. These records stay in the app’s local storage and may be included in <a href="https://support.apple.com/en-us/108770">device backups</a> depending on your settings.</span><span lang="ru">Luma хранит на iPhone текущий расчёт, до 100 недавних незакреплённых расчётов, закреплённые записи, ваши формулы и настройки. Чтобы ограничить частоту напоминаний о поддержке, приложение запоминает дату первого запуска, число расчётов до пяти и дату последнего показа. Эти сведения остаются в локальном хранилище приложения. В зависимости от настроек они могут входить в <a href="https://support.apple.com/ru-ru/108770">резервные копии устройства</a>.</span></p>
+<h2><span lang="en">Keeping or deleting your data</span><span lang="ru">Хранение и удаление данных</span></h2><p><span lang="en">To clear recent entries, open History and tap the trash icon. Pinned entries remain until you remove them individually. Delete a saved calculator from its edit screen. Deleting the app from your iPhone removes its local data. You can manage backups separately in your Apple settings.</span><span lang="ru">Чтобы очистить недавние записи, откройте историю и нажмите на корзину. Закреплённые записи можно удалить по одной. Свой калькулятор можно удалить на экране редактирования. При удалении приложения с iPhone удаляются и его локальные данные. Резервными копиями можно управлять отдельно в настройках Apple.</span></p>
+<h2><span lang="en">Purchases</span><span lang="ru">Покупки</span></h2><p><span lang="en">Apple processes the optional one-time purchase of Luma Plus. The app uses Apple’s StoreKit to check access, restore purchases and handle refunds. I do not receive your card details. Restoring a purchase does not restore your calculation history. Apple handles its records under <a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a>.</span><span lang="ru">Разовую покупку Luma Plus обрабатывает Apple. Приложение использует StoreKit для проверки доступа, восстановления покупок и учёта возвратов. Я не получаю реквизиты вашей карты. Восстановление покупки не восстанавливает историю расчётов. Действия Apple с данными описаны в <a href="https://www.apple.com/legal/privacy/ru/">политике конфиденциальности Apple</a>.</span></p>
+<h2><span lang="en">Email support</span><span lang="ru">Обращения в поддержку</span></h2><p><span lang="en">If you email me, I receive your email address and anything you choose to send. I use this information to respond to you and troubleshoot your issue. I keep it only as long as needed for those purposes or as required by law. To request access to or deletion of your messages, contact me at <a href="mailto:ilyapaddubny@gmail.com">ilyapaddubny@gmail.com</a>.</span><span lang="ru">Если вы напишете мне, я получу ваш адрес электронной почты и сведения, которые вы решите прислать. Они нужны для ответа и решения вашей проблемы. Я храню их только пока это необходимо для этих целей или требуется по закону. Чтобы запросить доступ к переписке или её удаление, напишите мне на <a href="mailto:ilyapaddubny@gmail.com">ilyapaddubny@gmail.com</a>.</span></p>
+<h2><span lang="en">This website</span><span lang="ru">Этот сайт</span></h2><p><span lang="en">These pages use no analytics or advertising cookies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> hosts the site and logs visitors’ IP addresses for security. This applies when you visit the pages, including when you open them from Luma.</span><span lang="ru">На этих страницах нет аналитики и рекламных файлов cookie. Сайт размещён на <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>. В целях безопасности хостинг регистрирует IP-адреса посетителей. Это происходит при открытии страниц, в том числе из приложения Luma.</span></p>
+
+</main>
+<footer><span>© 2026 Ilya Paddubny</span><a data-page href="index.html"><span lang="en">Calculator support</span><span lang="ru">Поддержка калькулятора</span></a></footer>
+<script>
+for(const link of document.querySelectorAll("a[data-page]"))link.search="?lang="+locale;
+document.querySelector('.choose a[hreflang="'+locale+'"]').setAttribute("aria-current","true");
+</script>
+</body>
+</html>

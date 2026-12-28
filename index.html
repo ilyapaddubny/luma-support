@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#120f1e">
+<title>Calculator support · Luma</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+const requested=new URLSearchParams(location.search).get("lang");
+const locale=["en","ru"].includes(requested)?requested:(navigator.language.toLowerCase().startsWith("ru")?"ru":"en");
+document.documentElement.lang=locale;
+if(locale==="ru")document.title="Поддержка калькулятора · Luma";
+</script>
+</head>
+<body class="help">
+<nav>
+<a class="home" data-page href="index.html"><img src="icon.png" alt="" width="44" height="44">Luma</a>
+<div class="choose"><a href="?lang=en" aria-label="English" hreflang="en">EN</a><a href="?lang=ru" aria-label="Русский" hreflang="ru">RU</a></div>
+</nav>
+<main>
+<header class="hero">
+<h1><span lang="en">Luma support</span><span lang="ru">Поддержка Luma</span></h1>
+<p><span lang="en">Need a hand? Email Ilya with your iPhone model, iOS version and what happened. Leave out passwords and payment details.</span><span lang="ru">Нужна помощь? Напишите Илье. Укажите модель iPhone, версию iOS и опишите проблему. Не присылайте пароли или платёжные данные.</span></p>
+<a class="email" href="mailto:ilyapaddubny@gmail.com?subject=Luma">ilyapaddubny@gmail.com</a>
+</header>
+<h2 class="question"><span lang="en">Common questions</span><span lang="ru">Частые вопросы</span></h2>
+<details open><summary><span lang="en">How do I restore Luma Plus?</span><span lang="ru">Как восстановить Luma Plus?</span></summary><p><span lang="en">Use the Apple Account that purchased Plus. Tap Standard at the top of the calculator, then the sliders to open Settings. Choose Luma Plus and tap Restore purchases. If you already see Lifetime access, Plus is active.</span><span lang="ru">Используйте Аккаунт Apple, с которого вы купили Plus. Нажмите «Обычный» вверху калькулятора и откройте «Настройки» кнопкой с ползунками. Выберите Luma Plus и нажмите «Восстановить покупки». Если вы видите «Доступ навсегда», Plus уже активен.</span></p></details>
+<details><summary><span lang="en">What does the one-time purchase unlock?</span><span lang="ru">Что даёт разовая покупка?</span></summary><p><span lang="en">Standard calculations, history and three themes are free. Plus unlocks the scientific keypad, graphs, converters, specialized tools, custom calculators and all 15 themes. You pay once. There’s no subscription or renewal.</span><span lang="ru">Обычный калькулятор, история и три темы бесплатны. Plus открывает научную клавиатуру, графики, конвертеры, специальные инструменты, создание своих калькуляторов и все 15 тем. Вы платите один раз, без подписки и продления.</span></p></details>
+<details><summary><span lang="en">How do I change the theme?</span><span lang="ru">Как сменить тему?</span></summary><p><span lang="en">Tap the three colored circles in the upper corner. Pick a theme to apply it or tap a locked illustration to see a preview. Close the preview to keep your current theme.</span><span lang="ru">Нажмите на три цветных кружка в верхнем углу. Выберите тему, чтобы применить её, или нажмите на картинку с замком для предпросмотра. Закройте предпросмотр, чтобы оставить текущую тему.</span></p></details>
+<details><summary><span lang="en">Can I edit an earlier calculation?</span><span lang="ru">Можно ли исправить прошлый расчёт?</span></summary><p><span lang="en">Tap the clock to open History and select a calculation. Tap its expression above the result to edit it. Tap the result to copy it.</span><span lang="ru">Нажмите на часы, чтобы открыть историю, и выберите расчёт. Коснитесь выражения над результатом, чтобы изменить его. Нажмите на сам результат, чтобы скопировать его.</span></p></details>
+<details><summary><span lang="en">How do I clear my history?</span><span lang="ru">Как очистить историю?</span></summary><p><span lang="en">Open History and tap the trash icon to clear recent calculations. Pinned results stay in place. To delete one entry, open its three-dot menu and choose Remove.</span><span lang="ru">Откройте историю и нажмите на корзину, чтобы очистить недавние расчёты. Закреплённые останутся. Для удаления одной записи нажмите на три точки рядом с ней и выберите «Удалить».</span></p></details>
+<details><summary><span lang="en">Does the calculator work offline?</span><span lang="ru">Можно ли считать без интернета?</span></summary><p><span lang="en">Yes. Calculations run on your iPhone. Connect to the internet to buy or restore Plus. Restoring Plus recovers your access. Your past calculations and saved formulas are stored on your device.</span><span lang="ru">Да. Вычисления выполняются на iPhone. Для покупки или восстановления Plus нужен интернет. Восстановление покупки возвращает доступ к функциям. История и формулы хранятся на устройстве.</span></p></details>
+
+</main>
+<footer><span>© 2026 Ilya Paddubny</span><a data-page href="privacy.html"><span lang="en">Privacy policy</span><span lang="ru">Конфиденциальность</span></a></footer>
+<script>
+for(const link of document.querySelectorAll("a[data-page]"))link.search="?lang="+locale;
+document.querySelector('.choose a[hreflang="'+locale+'"]').setAttribute("aria-current","true");
+</script>
+</body>
+</html>
